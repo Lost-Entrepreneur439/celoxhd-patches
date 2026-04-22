@@ -1,0 +1,48 @@
+From 727cbcaef32d06bcef8871e27ba4bf17264efc3e Mon Sep 17 00:00:00 2001
+From: Tylor Janzen <tylor.janzen@gmail.com>
+Date: Tue, 5 Nov 2013 23:49:50 -0700
+Subject: [PATCH 1/3] Add Menu Item for Advanced Device Settings
+
+---
+ res/values/strings.xml       |  2 ++
+ res/xml/settings_headers.xml | 11 +++++++++++
+ 2 files changed, 13 insertions(+)
+
+diff --git a/res/values/strings.xml b/res/values/strings.xml
+index 8e62842..5625479 100644
+--- a/res/values/strings.xml
++++ b/res/values/strings.xml
+@@ -2616,6 +2616,8 @@
+     <string name="verify_applications">Verify apps</string>
+     <!-- Applications settings screen, setting check box summary. This is the summary for "App Check" checkbox. [CHAR LIMIT=none] -->
+     <string name="verify_applications_summary">Disallow or warn before installation of apps that may cause harm</string>
++    <!-- Device settings title, on main settings screen. If clicked, the user is taken to the device settings screen full of device settings-->
++    <string name="device_settings">Advanced</string>
+     <!-- Applications settings screen, setting check box title. If checked, applications show more settings options. -->
+     <string name="advanced_settings">Advanced settings</string>
+     <!-- Applications settings screen, setting check box summary.  This is the summary for "Advanced settings" checkbox  -->
+diff --git a/res/xml/settings_headers.xml b/res/xml/settings_headers.xml
+index 1a6d3fb..016925e 100644
+--- a/res/xml/settings_headers.xml
++++ b/res/xml/settings_headers.xml
+@@ -184,6 +184,17 @@
+         android:title="@string/applications_settings"
+         android:id="@+id/application_settings" />
+ 
++    <!-- Device Settings -->
++    <header
++        android:icon="@drawable/ic_settings_advanced"
++        android:title="@string/device_settings"
++        android:id="@+id/device_settings">
++        <intent
++            android:action="com.cyanogenmod.action.LAUNCH_DEVICE_SETTINGS"
++            android:targetPackage="com.cyanogenmod.settings.device"
++            android:targetClass="com.cyanogenmod.settings.device.DeviceSettings" />
++    </header>
++
+     <!-- Manage users -->
+     <header
+         android:fragment="com.android.settings.users.UserSettings"
+-- 
+2.53.0
+

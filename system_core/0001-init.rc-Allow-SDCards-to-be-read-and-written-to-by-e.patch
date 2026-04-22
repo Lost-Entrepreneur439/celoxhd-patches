@@ -1,0 +1,25 @@
+From 9af7984d933306fdf6a6e47fff9a8b4e8e74c854 Mon Sep 17 00:00:00 2001
+From: Tylor Janzen <tylor.janzen@gmail.com>
+Date: Tue, 16 Dec 2014 03:14:03 -0700
+Subject: [PATCH] init.rc: Allow SDCards to be read and written to by everyone
+
+---
+ rootdir/init.rc | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/rootdir/init.rc b/rootdir/init.rc
+index 5db85ad..802d25a 100644
+--- a/rootdir/init.rc
++++ b/rootdir/init.rc
+@@ -73,7 +73,7 @@ loglevel 3
+ 
+     # See storage config details at http://source.android.com/tech/storage/
+     mkdir /mnt/shell 0700 shell shell
+-    mkdir /mnt/media_rw 0700 media_rw media_rw
++    mkdir /mnt/media_rw 0777 media_rw media_rw
+     mkdir /storage 0751 root sdcard_r
+ 
+     # Directory for putting things only root should see.
+-- 
+2.53.0
+

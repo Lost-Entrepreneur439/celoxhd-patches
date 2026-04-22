@@ -1,0 +1,25 @@
+From 84f160f8bc7c7f0f570484738bb1e0d57c09e458 Mon Sep 17 00:00:00 2001
+From: Tylor Janzen <tylor.janzen@gmail.com>
+Date: Tue, 9 Sep 2014 01:30:22 -0600
+Subject: [PATCH 3/3] DeviceSettings: Update package name for DeviceSettings
+
+---
+ res/xml/settings_headers.xml | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/res/xml/settings_headers.xml b/res/xml/settings_headers.xml
+index 016925e..37329cd 100644
+--- a/res/xml/settings_headers.xml
++++ b/res/xml/settings_headers.xml
+@@ -192,7 +192,7 @@
+         <intent
+             android:action="com.cyanogenmod.action.LAUNCH_DEVICE_SETTINGS"
+             android:targetPackage="com.cyanogenmod.settings.device"
+-            android:targetClass="com.cyanogenmod.settings.device.DeviceSettings" />
++            android:targetClass="com.cyanogenmod.settings.device.DisplaySettings" />
+     </header>
+ 
+     <!-- Manage users -->
+-- 
+2.53.0
+
